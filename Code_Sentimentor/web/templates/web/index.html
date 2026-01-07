@@ -1,0 +1,13 @@
+{% extends 'web/base.html' %}
+
+{% block title %}Code Sentiment Heatmap{% endblock %}
+
+{% block content %}
+    <h1>Code Sentiment Heatmap</h1>
+    <p>Paste your Python code below to analyze its emotional energy.</p>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn">Analyze Code</button>
+    </form>
+{% endblock %}

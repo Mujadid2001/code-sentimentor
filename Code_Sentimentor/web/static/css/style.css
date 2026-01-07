@@ -1,0 +1,159 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+p {
+    text-align: center;
+    font-size: 1.1em;
+    margin-bottom: 30px;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.code-input {
+    width: 100%;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    padding: 10px;
+    resize: vertical;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    text-decoration: none;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #0056b3;
+}
+
+.legend {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.legend-item {
+    padding: 8px 12px;
+    margin: 0 10px 10px 0;
+    border-radius: 4px;
+    font-weight: bold;
+    color: white;
+}
+
+.anxious {
+    background-color: rgba(220, 53, 69, 0.8);
+}
+
+.aggressive {
+    background-color: rgba(255, 193, 7, 0.8);
+}
+
+.lazy {
+    background-color: rgba(40, 167, 69, 0.8);
+}
+
+.code-display {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    overflow-x: auto;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.line {
+    display: flex;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.line-number {
+    background-color: #f8f9fa;
+    color: #666;
+    padding: 4px 8px;
+    border-right: 1px solid #ddd;
+    min-width: 50px;
+    text-align: right;
+    user-select: none;
+}
+
+.line-text {
+    padding: 4px 8px;
+    white-space: pre;
+    flex: 1;
+}
+
+.line.anxious .line-text {
+    background-color: rgba(220, 53, 69, 0.2);
+}
+
+.line.aggressive .line-text {
+    background-color: rgba(255, 193, 7, 0.2);
+}
+
+.line.lazy .line-text {
+    background-color: rgba(40, 167, 69, 0.2);
+}
+
+.line.anxious.aggressive .line-text {
+    background: linear-gradient(to right, rgba(220, 53, 69, 0.2), rgba(255, 193, 7, 0.2));
+}
+
+.line.anxious.lazy .line-text {
+    background: linear-gradient(to right, rgba(220, 53, 69, 0.2), rgba(40, 167, 69, 0.2));
+}
+
+.line.aggressive.lazy .line-text {
+    background: linear-gradient(to right, rgba(255, 193, 7, 0.2), rgba(40, 167, 69, 0.2));
+}
+
+.messages {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+.messages li {
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.messages .error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}

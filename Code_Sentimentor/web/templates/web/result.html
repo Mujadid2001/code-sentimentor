@@ -1,0 +1,22 @@
+{% extends 'web/base.html' %}
+
+{% block title %}Analysis Result{% endblock %}
+
+{% block content %}
+    <h1>Code Sentiment Heatmap</h1>
+    <div class="legend">
+        <div class="legend-item anxious">Anxious (Deep Nesting)</div>
+        <div class="legend-item aggressive">Aggressive (Many Calculations)</div>
+        <div class="legend-item lazy">Lazy (Short Variable Names)</div>
+    </div>
+    <div class="code-display">
+        {% for item in analysis %}
+            <div class="line{% if item.anxious > 5 %} anxious{% endif %}{% if item.aggressive > 3 %} aggressive{% endif %}{% if item.lazy > 5 %} lazy{% endif %}">
+                <span class="line-number">{{ item.line }}</span>
+                <span class="line-text">{{ item.text }}</span>
+            </div>
+        {% endfor %}
+    </div>
+    <br>
+    <a href="{% url 'index' %}" class="btn">Analyze Another Code</a>
+{% endblock %}
